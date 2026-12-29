@@ -1,5 +1,7 @@
 # C++ Primer 5th 作业及笔记
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 ## 目录
 
 - 第 1 章 开始
